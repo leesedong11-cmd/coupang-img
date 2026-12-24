@@ -1,1 +1,1 @@
-regresult/r202612250018_check.txt
+regresult/r202612250018_upload.txt
