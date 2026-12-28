@@ -1,1 +1,1 @@
-regresult/r202612282221_reimg.txt
+regresult/r202612282227_check.txt
