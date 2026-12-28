@@ -1,1 +1,1 @@
-regresult/r202612282227_check.txt
+regresult/r202612282227_autoimport.txt
