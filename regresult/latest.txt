@@ -1,1 +1,1 @@
-regresult/r202612291202_autoupload.txt
+regresult/r202612291214_check.txt
